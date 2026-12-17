@@ -1,0 +1,69 @@
+name: CI & BIMCC GitLab Mirror
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate Plugins, Format-1 Index & Tests (Node 24)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Typecheck packages & plugins
+        run: pnpm run typecheck
+
+      - name: Build prebuilt plugin bundles
+        run: pnpm run build:plugins
+
+      - name: Verify dual-mirror DSH Format-1 indexes & plugin manifests
+        run: pnpm run verify:index
+
+      - name: Run unit tests
+        run: pnpm test
+
+  mirror-to-bimcc-gitlab:
+    name: Mirror main to git.bimcc.com
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.BIMCC_MIRROR_TOKEN != ''
+    steps:
+      - name: Checkout full git history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push branch & tags to BIMCC GitLab mirror
+        env:
+          BIMCC_MIRROR_TOKEN: ${{ secrets.BIMCC_MIRROR_TOKEN }}
+          BIMCC_MIRROR_USER: ${{ secrets.BIMCC_MIRROR_USER || 'oauth2' }}
+        run: |
+          set -euo pipefail
+          git config --local credential.helper ''
+          MIRROR_URL="https://${BIMCC_MIRROR_USER}:${BIMCC_MIRROR_TOKEN}@git.bimcc.com/fyraopen/fyraharness-plugin.git"
+          git push "${MIRROR_URL}" HEAD:refs/heads/main --follow-tags 2>&1 | sed -E 's#https://[^@]+@#https://***@#g'

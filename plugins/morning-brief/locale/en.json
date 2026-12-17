@@ -1,0 +1,14 @@
+{
+  "title": "Daily Morning Brief (1-Page PPT)",
+  "description": "Crisp 3-slide morning standup brief synced with today's workbench todos, alerts, and team blockers — present in 3 minutes.",
+  "sidebar.title": "Morning Brief",
+  "sidebar.tooltip": "Open Daily Morning Brief PPT Studio",
+  "status.loadedHost": "Connected to local profile brief storage",
+  "status.loadedLocal": "Offline local mode (auto-saved to browser workspace)",
+  "status.syncedLive": "Synced today's workbench todos and alerts",
+  "status.syncedDraft": "Synced workspace identity (no live workbench feed available; kept as editable standup draft)",
+  "status.aiDispatched": "Standup polish prompt sent to FyraX AI Assistant (also copied to clipboard as fallback)",
+  "status.createdDeck": "Created today's morning brief deck",
+  "status.saved": "Auto-saved",
+  "status.deletedDeck": "Deleted selected morning brief deck"
+}

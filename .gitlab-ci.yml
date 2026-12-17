@@ -1,0 +1,31 @@
+image: node:24
+
+stages:
+  - verify
+
+variables:
+  PNPM_HOME: "$CI_PROJECT_DIR/.pnpm-store/bin"
+
+cache:
+  key:
+    files:
+      - pnpm-lock.yaml
+  paths:
+    - .pnpm-store
+
+verify-marketplace:
+  stage: verify
+  before_script:
+    - corepack enable
+    - corepack prepare pnpm@11.28.5 --activate
+    - pnpm config set store-dir "$CI_PROJECT_DIR/.pnpm-store"
+  script:
+    - pnpm install --frozen-lockfile || pnpm install
+    - pnpm run typecheck
+    - pnpm run build:plugins
+    - pnpm run verify:index
+    - pnpm test
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - if: '$CI_COMMIT_TAG =~ /^v/'

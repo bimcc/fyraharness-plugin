@@ -1,0 +1,74 @@
+{
+  "name": "@bimcc/fyra-plugin-weekly-report",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "BIMCC FyraX Platform Team",
+  "description": "Executive Keynote/PPT-style Engineering Weekly Report studio for FyraX & DeepSeek Harness — sync workbench data, present 16:9 slides, AI-polish, and export HTML/PDF.",
+  "keywords": [
+    "weekly-report",
+    "engineering",
+    "ppt",
+    "slides",
+    "deck",
+    "bimcc",
+    "fyrax",
+    "workbench"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "skills"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@fyrax/client-ui-sidebar"
+      ]
+    },
+    "market": {
+      "title": {
+        "en": "Engineering Weekly Report (PPT Studio)",
+        "zh": "工程周报 · PPT 汇报演播室"
+      },
+      "description": {
+        "en": "Open weekly engineering reports like a Keynote/PPT right inside your FyraX Workbench tab. Sync workspace KPIs, milestones & risks, polish slides with AI, present fullscreen, and export standalone HTML/PDF.",
+        "zh": "在 FyraX 工作台一键打开高管级 16:9 工程周报 PPT。自动汇总工作台指标、里程碑进度与风险预警，支持 AI 单页润色、全屏放映及单文件 HTML / PDF 打印导出。"
+      },
+      "category": "reporting",
+      "labels": [
+        "official",
+        "ppt-deck",
+        "ai-ready",
+        "workbench-tab"
+      ],
+      "featuredOrder": 1
+    }
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

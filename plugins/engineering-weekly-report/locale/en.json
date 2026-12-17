@@ -1,0 +1,14 @@
+{
+  "title": "Engineering Weekly Report (PPT Studio)",
+  "description": "Open weekly engineering reports like a Keynote/PPT right inside your FyraX Workbench tab. Sync workspace KPIs, milestones & risks, polish slides with AI, present fullscreen, and export standalone HTML/PDF.",
+  "sidebar.title": "Weekly Report",
+  "sidebar.tooltip": "Open Engineering Weekly Report PPT Studio",
+  "status.loadedHost": "Connected to local profile deck storage",
+  "status.loadedLocal": "Offline local mode (auto-saved to browser workspace)",
+  "status.syncedLive": "Synced live workbench signals; unlinked dimensions remain editable",
+  "status.syncedDraft": "Synced workspace identity (no live workbench feed available; kept as editable template draft)",
+  "status.aiDispatched": "Polish prompt sent to FyraX AI Assistant (also copied to clipboard as fallback)",
+  "status.createdDeck": "Created new weekly engineering report deck",
+  "status.saved": "Auto-saved",
+  "status.deletedDeck": "Deleted selected weekly report deck"
+}

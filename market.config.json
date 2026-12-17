@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "title": {
+    "en": "BIMCC Official FyraHarness Plugin Market",
+    "zh": "BIMCC 官方 FyraHarness 插件市场"
+  },
+  "description": {
+    "en": "Official BIMCC Git plugin marketplace for DeepSeek Harness (DSH 0.3.0-rc.2) and FyraX — executive PPT deck studios, engineering briefings, and scenario workspaces with prebuilt bundles and commit-pinned installs.",
+    "zh": "BIMCC 官方 DeepSeek Harness (DSH 0.3.0-rc.2) 与 FyraX Git 插件市场，提供高管级工程周报 PPT 演播室、晨会简报与场景工作台插件，全量预编译零 postinstall 并按 Commit SHA 精确锁定安装。"
+  },
+  "defaultAuthor": "BIMCC FyraX Platform Team",
+  "defaultDshEngine": ">=0.3.0-rc.2",
+  "mirrors": {
+    "github": {
+      "file": "index.json",
+      "sourceUrl": "https://github.com/bimcc/fyraharness-plugin.git",
+      "repositoryUrl": "https://github.com/bimcc/fyraharness-plugin",
+      "homepageBase": "https://github.com/bimcc/fyraharness-plugin/tree/main"
+    },
+    "cn": {
+      "file": "index.cn.json",
+      "sourceUrl": "https://git.bimcc.com/fyraopen/fyraharness-plugin.git",
+      "repositoryUrl": "https://git.bimcc.com/fyraopen/fyraharness-plugin",
+      "homepageBase": "https://git.bimcc.com/fyraopen/fyraharness-plugin/-/tree/main"
+    }
+  },
+  "metadata": {
+    "categories": {
+      "reporting": {
+        "title": {
+          "en": "Executive Reporting",
+          "zh": "工程汇报与周报"
+        }
+      },
+      "briefing": {
+        "title": {
+          "en": "Daily Briefing",
+          "zh": "晨会与态势简报"
+        }
+      },
+      "engineering": {
+        "title": {
+          "en": "BIM & Engineering",
+          "zh": "BIM 与工程建造"
+        }
+      },
+      "collaboration": {
+        "title": {
+          "en": "Team Collaboration",
+          "zh": "团队协同工作台"
+        }
+      }
+    },
+    "labels": {
+      "official": {
+        "title": {
+          "en": "BIMCC Official",
+          "zh": "BIMCC 官方"
+        }
+      },
+      "ppt-deck": {
+        "title": {
+          "en": "PPT Deck Studio",
+          "zh": "PPT 演播室"
+        }
+      },
+      "ai-ready": {
+        "title": {
+          "en": "AI Assisted",
+          "zh": "AI 润色联动"
+        }
+      },
+      "workbench-tab": {
+        "title": {
+          "en": "Workbench Tab",
+          "zh": "工作台标签页"
+        }
+      }
+    },
+    "sortKeys": {
+      "featured": {
+        "title": {
+          "en": "Featured Order",
+          "zh": "精选推荐"
+        },
+        "order": "asc"
+      },
+      "updated": {
+        "title": {
+          "en": "Recently Updated",
+          "zh": "最近更新"
+        },
+        "order": "desc"
+      }
+    }
+  }
+}

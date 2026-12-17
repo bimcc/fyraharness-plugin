@@ -1,0 +1,14 @@
+{
+  "title": "工程周报 · PPT 汇报演播室",
+  "description": "在 FyraX 工作台一键打开高管级 16:9 工程周报 PPT。自动汇总工作台指标、里程碑进度与风险预警，支持 AI 单页润色、全屏放映及单文件 HTML / PDF 打印导出。",
+  "sidebar.title": "工程周报",
+  "sidebar.tooltip": "打开工程周报 PPT 汇报演播室",
+  "status.loadedHost": "已连接本地周报存储服务",
+  "status.loadedLocal": "离线本地模式（自动保存至浏览器工作区）",
+  "status.syncedLive": "已同步工作台实绩数据，未接入维度保持可编辑标注",
+  "status.syncedDraft": "已同步工作空间信息（未拉取到实时待办/预警接口，保留可编辑模板草稿）",
+  "status.aiDispatched": "已将润色提示词发送至 FyraX AI 助手，请查看对话侧栏或粘贴使用",
+  "status.createdDeck": "已创建本周工程周报演示文稿",
+  "status.saved": "已自动保存",
+  "status.deletedDeck": "已删除选定周报文稿"
+}

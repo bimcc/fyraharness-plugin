@@ -1,0 +1,10 @@
+{
+  "name": "@bimcc/fyra-deck-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed fyra.deck.v1 presentation schema, workbench deck builders, AI polish prompt generator, and standalone HTML/Markdown exporters.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

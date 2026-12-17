@@ -1,0 +1,26 @@
+# Dependencies & package manager caches
+node_modules/
+.pnpm-store/
+
+# Build & tool caches
+dist/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit credentials)
+.env
+.env.*
+
+# IMPORTANT:
+# DSH 0.3.0-rc.2 installs Git plugins directly from committed prebuilt files
+# without running postinstall scripts. NEVER ignore prebuilt plugin bundles:
+!plugins/*/index.js
+!plugins/*/client.js

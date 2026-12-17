@@ -1,0 +1,7 @@
+- insert:
+    - id: bimcc-weekly-report
+      name: '@bimcc/fyra-plugin-weekly-report'
+      config:
+        storageDir: '.fyrax/plugins/weekly-report'
+        defaultTheme: 'executive-slate'
+        maxDecks: 50

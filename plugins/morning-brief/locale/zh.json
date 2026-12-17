@@ -1,0 +1,14 @@
+{
+  "title": "每日晨会 · 一页纸简报",
+  "description": "专为工程团队早会打造的 3 页精炼 PPT 简报，聚焦今日核心目标、逾期卡点与跨专业协调，3 分钟高效开完晨会。",
+  "sidebar.title": "每日晨会",
+  "sidebar.tooltip": "打开每日晨会一页纸 PPT 简报",
+  "status.loadedHost": "已连接本地晨会简报存储服务",
+  "status.loadedLocal": "离线本地模式（自动保存至浏览器工作区）",
+  "status.syncedLive": "已同步今日工作台待办与红黄牌预警",
+  "status.syncedDraft": "已同步工作空间信息（未拉取到实时待办/预警接口，保留晨会可编辑草稿）",
+  "status.aiDispatched": "已将晨会润色提示词发送至 FyraX AI 助手，请查看对话侧栏或粘贴使用",
+  "status.createdDeck": "已创建今日晨会简报",
+  "status.saved": "已自动保存",
+  "status.deletedDeck": "已删除选定晨会简报"
+}

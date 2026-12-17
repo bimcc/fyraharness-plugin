@@ -1,0 +1,24 @@
+{
+  "name": "bimcc-fyraharness-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BIMCC official DeepSeek Harness (DSH 0.3.0-rc.2) Git Plugin Marketplace monorepo and PPT Deck engine.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build:plugins": "node scripts/build-plugins.mjs",
+    "build:index": "node scripts/build-index.mjs",
+    "verify:index": "node scripts/verify-index.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test tests/*.test.mjs",
+    "check": "pnpm run typecheck && pnpm run build:plugins && pnpm run verify:index && pnpm run test"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "esbuild": "^0.25.1",
+    "react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

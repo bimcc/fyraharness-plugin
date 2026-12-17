@@ -1,0 +1,75 @@
+{
+  "name": "@bimcc/fyra-plugin-morning-brief",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "BIMCC FyraX Platform Team",
+  "description": "Crisp 3-slide Daily Morning Brief PPT studio for FyraX & DeepSeek Harness — align today's priorities, overdue alerts, and team blockers in 3 minutes.",
+  "keywords": [
+    "morning-brief",
+    "standup",
+    "daily-briefing",
+    "ppt",
+    "slides",
+    "deck",
+    "bimcc",
+    "fyrax",
+    "workbench"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "skills"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@fyrax/client-ui-sidebar"
+      ]
+    },
+    "market": {
+      "title": {
+        "en": "Daily Morning Brief (1-Page PPT)",
+        "zh": "每日晨会 · 一页纸简报"
+      },
+      "description": {
+        "en": "Crisp 3-slide morning standup brief synced with today's workbench todos, alerts, and team blockers — present in 3 minutes.",
+        "zh": "专为工程团队早会打造的 3 页精炼 PPT 简报，聚焦今日核心目标、逾期卡点与跨专业协调，3 分钟高效开完晨会。"
+      },
+      "category": "briefing",
+      "labels": [
+        "official",
+        "ppt-deck",
+        "ai-ready",
+        "workbench-tab"
+      ],
+      "featuredOrder": 2
+    }
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

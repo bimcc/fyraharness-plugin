@@ -1,0 +1,7 @@
+- insert:
+    - id: bimcc-morning-brief
+      name: '@bimcc/fyra-plugin-morning-brief'
+      config:
+        storageDir: '.fyrax/plugins/morning-brief'
+        defaultTheme: 'blueprint-blue'
+        maxDecks: 60

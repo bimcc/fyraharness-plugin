@@ -1,0 +1,16 @@
+{
+  "name": "@bimcc/fyra-deck-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Keynote/Linear-grade React 19 PPT Deck Studio, 16:9 SlideRenderer with pure semantic SVGs, inline SlideEditorDrawer, and Fullscreen presentation mode for DSH plugins.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@bimcc/fyra-deck-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
