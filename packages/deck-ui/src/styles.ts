@@ -802,16 +802,19 @@ export const DECK_UI_STYLES = `
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 20px 28px 54px;
+  padding: 0;
+  overflow: hidden;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 .fd-present-stage {
-  width: min(100%, calc((100vh - 82px) * 16 / 9));
-  aspect-ratio: 16 / 9;
-  border-radius: 10px;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  max-width: none;
+  max-height: none;
+  border-radius: 0;
   overflow: hidden;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.72);
+  box-shadow: none;
 }
 
 .fd-present-hud {
@@ -829,8 +832,8 @@ export const DECK_UI_STYLES = `
   color: #f8fafc;
   backdrop-filter: blur(12px);
   font-size: 12.5px;
-  opacity: 0.78;
-  transition: opacity 160ms ease;
+  opacity: 0.34;
+  transition: opacity 180ms ease;
 }
 
 .fd-present-hud:hover {

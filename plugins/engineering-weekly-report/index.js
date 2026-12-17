@@ -1822,6 +1822,27 @@ function exportDeckToHtml(deck) {
     border: 1px solid var(--border);
   }
   .slide-frame.is-active { display: block; }
+  :fullscreen .deck-shell {
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+  :fullscreen .slide-frame {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    aspect-ratio: auto;
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+  }
+  :fullscreen .slide-canvas {
+    padding: clamp(36px, 5.5vh, 72px) clamp(44px, 6vw, 96px) clamp(26px, 4vh, 48px);
+  }
+  :fullscreen .slide-header h2 { font-size: clamp(26px, 2.8vw, 42px); }
+  :fullscreen .deck-controls { opacity: 0.32; transition: opacity 0.2s ease; }
+  :fullscreen .deck-controls:hover { opacity: 1; }
   .slide-canvas {
     width: 100%;
     height: 100%;
