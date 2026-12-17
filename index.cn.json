@@ -116,17 +116,17 @@
         ],
         "sortKeys": {
           "featured": 1,
-          "updated": 1797476843
+          "updated": 1797478839
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797476843,
+          "publishTimestamp": 1797478839,
           "source": {
             "type": "git",
             "url": "https://git.bimcc.com/fyraopen/fyraharness-plugin.git",
-            "commit": "8b29538c7bfe18949967dd0eb95a7208e9587660",
+            "commit": "e916a3c4b9ecae3af078f9d03a55acaf08868f74",
             "path": "plugins/engineering-weekly-report"
           },
           "engines": {
@@ -173,17 +173,17 @@
         ],
         "sortKeys": {
           "featured": 2,
-          "updated": 1797476843
+          "updated": 1797478839
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797476843,
+          "publishTimestamp": 1797478839,
           "source": {
             "type": "git",
             "url": "https://git.bimcc.com/fyraopen/fyraharness-plugin.git",
-            "commit": "8b29538c7bfe18949967dd0eb95a7208e9587660",
+            "commit": "e916a3c4b9ecae3af078f9d03a55acaf08868f74",
             "path": "plugins/morning-brief"
           },
           "engines": {
